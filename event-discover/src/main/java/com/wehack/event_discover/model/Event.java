@@ -1,4 +1,4 @@
-package com.wehack.event_discover;
+package com.wehack.event_discover.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
