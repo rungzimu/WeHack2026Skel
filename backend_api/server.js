@@ -1,12 +1,14 @@
 import express from "express";
 import dotenv from "dotenv";
 import fetch from "node-fetch";
+import cors from "cors";
 
 dotenv.config();
 console.log("Geoapify key:", process.env.GEOAPIFY_KEY);
 
 const app = express();
 app.use(express.json());
+app.use(cors());
 
 // Test route - just to make sure server works
 app.get("/", (req, res) => {
@@ -23,6 +25,7 @@ app.get("/events", async (req, res) => {
   res.json(data._embedded?.events || []);
 });
 
+//Events from Geoapify
 app.get("/places", async (req, res) => {
   const { city, category } = req.query;
 
