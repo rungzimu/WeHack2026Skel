@@ -1,0 +1,20 @@
+{
+  "name": "wehack26",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^41.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rungzimu/WeHack2026Skel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="discover.css" />
+</head>
+<body>
+  <div class="transition-overlay"></div>
+  <div class="page-wrapper">
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">✦ Discover</div>
+        <div class="nav">
+          <button class="nav-btn active">Events</button>
+          <button class="nav-btn" onclick="navigateTo('alerts.html')">Alerts</button>
+          <button class="nav-btn" onclick="navigateTo('profile.html')">Profile</button>
+        </div>
+      </header>
+      <main>
+        <div class="greeting">
+          <h1>Hey! 👋</h1>
+          <p>We found events you might love</p>
+        </div>
+        <div class="filters" id="filterContainer">
+          <button class="filter active">All Events</button>
+        </div>
+        <p class="section-title">Events For You</p>
+        <div class="card-grid" id="cardGrid"></div>
+        <div class="favorites-section">
+          <p class="section-title">❤️ Saved Events</p>
+          <div class="favorites-empty" id="favEmpty">
+            You haven't saved any events yet — tap the heart on an event to save it!
+          </div>
+          <div class="favorites-grid" id="favGrid"></div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="discover.js"></script>
+</body>
+</html>
