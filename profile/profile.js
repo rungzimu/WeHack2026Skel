@@ -45,6 +45,15 @@ window.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+window.addEventListener("DOMContentLoaded", () => {
+  const overlay = document.querySelector(".transition-overlay");
+  const wrapper = document.querySelector(".page-wrapper");
+  setTimeout(() => {
+    overlay.classList.add("fade-out");
+    wrapper.classList.add("visible");
+  }, 100);
+});
+
 const age = document.getElementById("ageRange");
 const ageVal = document.getElementById("ageValue");
 age.addEventListener("input", () => { ageVal.textContent = age.value; });
@@ -106,7 +115,7 @@ document.getElementById("saveBtn").addEventListener("click", () => {
     btn.style.background = "";
     document.body.style.transition = "opacity 0.5s ease";
     document.body.style.opacity = "0";
-    setTimeout(() => { window.location.href = "discover.html"; }, 500);
+    setTimeout(() => { window.location.href = "../discover/discover.html"; }, 500);
   }, 1500);
 });
 

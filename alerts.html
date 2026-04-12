@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alert Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="alerts.css" />
+</head>
+<body>
+  <div class="transition-overlay"></div>
+  <div class="page-wrapper">
+    <div class="page">
+      <header class="topbar">
+        <div class="brand">✦ Discover</div>
+        <div class="nav">
+          <button class="nav-btn" onclick="navigateTo('discover/discover.html')">Events</button>
+          <button class="nav-btn active">Alerts</button>
+          <button class="nav-btn" onclick="navigateTo('profile.html')">Profile</button>
+        </div>
+      </header>
+      <main>
+        <div class="page-header">
+          <div class="header-icon">🔔</div>
+          <div>
+            <h1>Alert Settings</h1>
+            <p>Choose what you'd like to be notified about</p>
+          </div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="stat-num pink" id="statAlerts">1</span>
+            <span class="stat-label">Active Alerts</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num pink" id="statInterests">0</span>
+            <span class="stat-label">Interests</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-num green" id="statDistance">10mi</span>
+            <span class="stat-label">Max Distance</span>
+          </div>
+        </div>
+        <div class="section">
+          <p class="section-title">Notification Methods</p>
+          <div class="notif-methods">
+            <div class="notif-card" id="emailCard">
+              <div>
+                <p class="notif-title">Email</p>
+                <p class="notif-desc">Daily digest of new events</p>
+              </div>
+              <div class="toggle off" id="emailToggle"><span></span></div>
+            </div>
+            <div class="notif-card active" id="pushCard">
+              <div>
+                <p class="notif-title">Push</p>
+                <p class="notif-desc">Instant notifications</p>
+              </div>
+              <div class="toggle on" id="pushToggle"><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="section">
+          <p class="section-title">Alert Types</p>
+          <div class="alert-list" id="alertList"></div>
+        </div>
+        <button class="save-btn-main">Save Alert Preferences</button>
+      </main>
+    </div>
+  </div>
+  <script src="alerts.js"></script>
+</body>
+</html>

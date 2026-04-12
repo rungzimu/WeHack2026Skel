@@ -58,5 +58,5 @@ ctaBtn.addEventListener("click", () => {
 
   document.body.style.transition = "opacity 0.5s ease";
   document.body.style.opacity = "0";
-  setTimeout(() => { window.location.href = "discover.html"; }, 500);
+  setTimeout(() => { window.location.href = "discover/discover.html"; }, 500);
 });
